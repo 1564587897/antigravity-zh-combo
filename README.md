@@ -135,6 +135,18 @@ A：脚本不碰账号和登录态，也不读取对话内容。它替换的是�
 **Q：为什么宠物和配额要单独装 GravMate？**
 A：这两块能力来自 GravMate（Apache-2.0），不是汉化包的一部分。加上 `-WithGravMate` 就会一并装好，顺序由脚本保证。
 
+## 反馈渠道（先看这里再提 issue）
+
+本仓库只做编排：下载哪个包、校验、备份、替换、回滚。**词典内容和客户端增强不是本仓库维护的**，按问题类型分流：
+
+| 你遇到的问题 | 去哪里反馈 |
+|---|---|
+| 译文缺失、译错、中英混排，新版界面没汉化 | [antigravity-cn-community/Antigravity-Chinese-Localization/issues](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization/issues) |
+| 宠物不显示、配额环数字不对、用量统计异常 | [DDiabolous/gravmate/issues](https://github.com/DDiabolous/gravmate/issues) |
+| 脚本本身：下载失败、哈希校验不通过、备份/还原有问题、版本识别错误 | 本仓库的 Issues |
+
+分流的原因很简单：词条由上游社区维护，我要改也只能改他们的包，直接提到上游才能被真正修掉；反过来，脚本的问题提到上游同样没人接。
+
 ## 免责声明
 
 - 本项目与 Google LLC 无任何关联，未获其授权或认可。
