@@ -1,0 +1,13 @@
+# 运行时产物，绝不提交
+*.asar
+*.asar.*
+downloads/
+cache/
+backups/
+*.log
+
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
