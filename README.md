@@ -110,6 +110,15 @@ Remove-Item -Recurse -Force "$env:USERPROFILE\.gravmate"
         └─ 可选：npm i -g gravmate && gravmate apply
 ```
 
+上图中每个环节的内容都由上游项目提供，本仓库只负责调用、校验与回滚：
+
+| 环节 | 内容来源 | 许可 |
+|---|---|---|
+| 第 2–3 行：按版本查询并下载应用包 | [antigravity-cn-community/Antigravity-Chinese-Localization](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization) | MIT |
+| 第 7 行：宠物、配额环、用量统计 | [DDiabolous/gravmate](https://github.com/DDiabolous/gravmate) | Apache-2.0 |
+
+本仓库**不含任何 Google 文件**，也不复制上述两个项目的代码：应用包在运行时从上游 Release 下载，GravMate 通过 npm 安装，两者的许可与版权归属见 [ATTRIBUTION.md](ATTRIBUTION.md)。
+
 日志写在 `%USERPROFILE%\.antigravity-zh\install.log`。
 
 ## 常见问题
